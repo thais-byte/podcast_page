@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Podcast UnB Direito: um espaço para aprender e conversar sobre conteúdos relacionados ao Direito.">
+  <meta name="theme-color" content="#f6f0e8">
+  <title>Podcast UnB Direito | Seu espaço para aprender</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Podcast UnB Direito - início">
+      <img src="assets/logo-podcast.webp" alt="Logo do Podcast UnB Direito">
+      <span>Podcast <b>UnB Direito</b></span>
+    </a>
+    <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    <nav class="navigation" aria-label="Navegação principal">
+      <a href="#sobre">O podcast</a>
+      <a href="#participantes">Participantes</a>
+      <a href="#episodios">Episódios</a>
+      <a class="nav-cta" href="#gravar">Gravar agora <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> DESDE 2026 · BRASÍLIA</p>
+        <h1>Direito em pauta.<br><em>Conhecimento</em> em conversa.</h1>
+        <p class="hero-description">Seu espaço para aprender, questionar e conversar sobre o universo do Direito.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#episodios">Explorar episódios <span>↓</span></a>
+          <a class="text-link" href="#sobre">Conheça o podcast <span>↗</span></a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="orbit orbit-blue"></div>
+        <div class="orbit orbit-red"></div>
+        <div class="hero-logo-wrap">
+          <img src="assets/logo-podcast.webp" alt="Identidade visual do Podcast UnB Direito">
+        </div>
+        <span class="hero-note note-top">IDEIAS QUE CONECTAM</span>
+        <span class="hero-note note-bottom">DIREITO PARA TODOS</span>
+      </div>
+      <div class="hero-bottomline"><span>UNIVERSIDADE DE BRASÍLIA</span><span>01 / 03</span></div>
+    </section>
+
+    <section class="intro section" id="sobre">
+      <div class="section-kicker">01 — SOBRE O PODCAST</div>
+      <div class="intro-content">
+        <h2>Entender o Direito<br>pode ser <span>uma conversa.</span></h2>
+        <div class="intro-text">
+          <p>O Podcast UnB Direito é um espaço para todos que têm interesse em entender mais sobre conteúdos relacionados ao Direito. Por meio de conversas e explicações, buscamos aproximar temas jurídicos do cotidiano.</p>
+          <p>O podcast é apresentado por estudantes de Direito da Universidade de Brasília (UnB), que compartilham aprendizados, perspectivas e discussões sobre diferentes assuntos da área.</p>
+          <div class="signature"><span></span> Seu espaço para aprender</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="participants section" id="participantes">
+      <div class="section-heading">
+        <div>
+          <div class="section-kicker">02 — QUEM APRESENTA</div>
+          <h2>As vozes por<br><span>trás da conversa.</span></h2>
+        </div>
+        <p>Três estudantes, diferentes perspectivas e uma vontade em comum: aprender e compartilhar conhecimento.</p>
+      </div>
+
+      <div class="people-grid">
+        <article class="person-card">
+          <div class="person-photo"><img src="assets/sophia.webp" alt="Foto de Sophia Milena Zaluski Santos"></div>
+          <div class="person-info">
+            <span class="person-number">01 / APRESENTADORA</span>
+            <h3>Sophia Milena<br>Zaluski Santos</h3>
+            <p>Matrícula: <strong>261024336</strong></p>
+          </div>
+          <span class="person-mark">S.</span>
+        </article>
+        <article class="person-card person-card-offset">
+          <div class="person-photo"><img src="assets/thais.webp" alt="Foto de Thaís Silva Kurokawa"></div>
+          <div class="person-info">
+            <span class="person-number">02 / APRESENTADORA</span>
+            <h3>Thaís Silva<br>Kurokawa</h3>
+            <p>Matrícula: <strong>261037568</strong></p>
+          </div>
+          <span class="person-mark">T.</span>
+        </article>
+        <article class="person-card">
+          <div class="person-photo"><img src="assets/vitoria.webp" alt="Foto de Vitória Marinho dos Santos"></div>
+          <div class="person-info">
+            <span class="person-number">03 / APRESENTADORA</span>
+            <h3>Vitória Marinho<br>dos Santos</h3>
+            <p>Matrícula: <strong>261037862</strong></p>
+          </div>
+          <span class="person-mark">V.</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="call-section" id="gravar">
+      <div class="call-decoration">AO VIVO <span>●</span></div>
+      <div class="call-content">
+        <div class="section-kicker light">03 — VAMOS CONVERSAR?</div>
+        <h2>Uma nova conversa<br>começa com um <em>clique.</em></h2>
+        <p>Clique aqui para iniciar um novo podcast. A sala será aberta para a gravação do tema:</p>
+        <div class="topic"><span class="topic-label">TEMA DO PODCAST</span><strong>A Teoria Geral do Estado para Jellinek</strong></div>
+        <button class="button button-call" id="startCall"><span class="phone-icon">☎</span> Ligar para as participantes <span class="button-arrow">↗</span></button>
+        <p class="call-hint">A sala de chamada será aberta em uma nova aba. Compartilhe o link com as outras participantes para que elas possam entrar.</p>
+      </div>
+      <div class="call-graphic" aria-hidden="true">
+        <div class="call-ring ring-one"></div><div class="call-ring ring-two"></div>
+        <div class="call-center">POD<br><span>CAST</span></div>
+        <div class="call-dot dot-one"></div><div class="call-dot dot-two"></div><div class="call-dot dot-three"></div>
+      </div>
+    </section>
+
+    <section class="episodes section" id="episodios">
+      <div class="section-heading">
+        <div>
+          <div class="section-kicker">04 — ARQUIVO DE CONVERSAS</div>
+          <h2>Ouça e reveja<br><span>nossos episódios.</span></h2>
+        </div>
+        <p>Um espaço para reunir conversas anteriores sobre matérias e temas do Direito.</p>
+      </div>
+      <div class="episodes-grid" id="episodesGrid">
+        <article class="episode-card">
+          <div class="episode-art art-blue"><span>EP. 01</span><div class="play-symbol">▶</div><small>UNB · DIREITO</small></div>
+          <div class="episode-meta"><span>EPISÓDIO ANTERIOR</span><span>01</span></div>
+          <h3>Introdução ao pensamento jurídico</h3>
+          <p>Adicione aqui o vídeo do episódio.</p>
+          <a class="episode-link" href="#episodios">Vídeo em breve <span>↗</span></a>
+        </article>
+        <article class="episode-card">
+          <div class="episode-art art-red"><span>EP. 02</span><div class="play-symbol">▶</div><small>UNB · DIREITO</small></div>
+          <div class="episode-meta"><span>EPISÓDIO ANTERIOR</span><span>02</span></div>
+          <h3>Estado, poder e sociedade</h3>
+          <p>Adicione aqui o vídeo do episódio.</p>
+          <a class="episode-link" href="#episodios">Vídeo em breve <span>↗</span></a>
+        </article>
+        <article class="episode-card">
+          <div class="episode-art art-mix"><span>EP. 03</span><div class="play-symbol">▶</div><small>UNB · DIREITO</small></div>
+          <div class="episode-meta"><span>EPISÓDIO ANTERIOR</span><span>03</span></div>
+          <h3>Direito e vida em sociedade</h3>
+          <p>Adicione aqui o vídeo do episódio.</p>
+          <a class="episode-link" href="#episodios">Vídeo em breve <span>↗</span></a>
+        </article>
+      </div>
+      <p class="episodes-note">Os cartões acima são espaços reservados. Insira os links dos vídeos reais no arquivo <code>script.js</code> para disponibilizar os episódios.</p>
+    </section>
+
+    <section class="closing">
+      <img src="assets/logo-podcast.webp" alt="" class="closing-logo">
+      <p>Curiosidade é o começo de toda boa conversa.</p>
+      <a href="#inicio">Voltar ao início ↑</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© 2026 PODCAST UNB DIREITO</span>
+    <span>FEITO POR ESTUDANTES DE DIREITO · BRASÍLIA</span>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
